@@ -1,0 +1,335 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --ink: #251b38;
+    --muted: #756d84;
+    --blue: #6f35dc;
+    --accent: #0c0a0a;
+    --line: #ebe5f3;
+}
+
+body {
+    min-width: 320px;
+    margin: 0;
+    color: var(--ink);
+    background: #f7f4fc;
+    font-family: "DM Sans", sans-serif;
+}
+
+.navbar {
+    min-height: 68px;
+}
+
+.navbar-brand {
+    color: var(--ink);
+    font-family: Manrope, sans-serif;
+    font-size: 1.08rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+.navbar-brand:hover {
+    color: var(--blue);
+}
+
+.brand-icon {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border-radius: 10px;
+    color: #fff;
+    background: var(--blue);
+    font-size: 1rem;
+}
+
+.registration-page {
+    min-height: calc(100vh - 68px);
+    background:
+        radial-gradient(ellipse at 9% 5%, rgba(111, 53, 220, 0.13), transparent 30%),
+        #f7f4fc;
+}
+
+.page-heading h1 {
+    margin: 5px 0 7px;
+    color: var(--ink);
+    font-family: Manrope, sans-serif;
+    font-size: clamp(1.7rem, 3vw, 2.25rem);
+    font-weight: 800;
+    letter-spacing: -0.045em;
+}
+
+.page-heading p {
+    color: var(--muted);
+}
+
+.eyebrow,
+.form-kicker {
+    color: var(--blue);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.page-heading .eyebrow::before {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    content: "";
+}
+
+.registration-card,
+.info-card {
+    overflow: hidden;
+    border: 1px solid rgba(222, 213, 237, 0.9);
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 14px 40px rgba(71, 37, 130, 0.09);
+}
+
+.registration-card-header {
+    padding: 20px 24px;
+    border-bottom-color: var(--line);
+    background: #fff;
+}
+
+.registration-card-header h2 {
+    color: var(--ink);
+    font-family: Manrope, sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+.registration-card-header .form-kicker {
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.required-mark {
+    color: #241416;
+}
+
+.section-card {
+    border-color: var(--line);
+    border-radius: 11px;
+    box-shadow: none;
+}
+
+.section-card-header {
+    min-height: 48px;
+    padding: 10px 15px;
+    border-bottom-color: var(--line);
+    border-left: 3px solid rgba(8, 8, 8, 0.65);
+    background: #fbf9ff;
+    color: #403354;
+}
+
+.section-icon {
+    display: inline-grid;
+    width: 27px;
+    height: 27px;
+    flex: 0 0 27px;
+    place-items: center;
+    border-radius: 8px;
+    color: var(--blue);
+    background: #f0eaff;
+    font-size: 0.83rem;
+}
+
+.section-card .card-body {
+    padding: 17px;
+}
+
+.form-label,
+.col-form-label {
+    margin-bottom: 7px;
+    color: #403354;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    min-height: 44px;
+    border-color: #ded6e9;
+    border-radius: 8px;
+    color: var(--ink);
+    font-size: 0.84rem;
+}
+
+.form-control::placeholder {
+    color: #9c93a8;
+}
+
+.input-group .form-control {
+    min-height: 44px;
+}
+
+.input-group-text {
+    border-color: #ded6e9;
+    border-radius: 8px 0 0 8px;
+    color: #6f35dc;
+    background: #faf7ff;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #aa89ec;
+    box-shadow: 0 0 0 0.2rem rgba(111, 53, 220, 0.16);
+}
+
+.form-check-input {
+    border-color: #c8d3df;
+}
+
+.form-check-input:checked {
+    border-color: var(--blue);
+    background-color: var(--blue);
+}
+
+.form-check-input:focus {
+    border-color: #aa89ec;
+    box-shadow: 0 0 0 0.2rem rgba(111, 53, 220, 0.16);
+}
+
+.consent-label {
+    color: #59697a;
+    font-size: 0.78rem;
+    line-height: 1.55;
+}
+
+.process-step {
+    display: flex;
+    gap: 12px;
+    padding: 12px 0;
+}
+
+.process-step + .process-step {
+    border-top: 1px solid var(--line);
+}
+
+.process-number {
+    display: grid;
+    width: 28px;
+    height: 28px;
+    flex: 0 0 28px;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--blue);
+    background: #f0eaff;
+    font-size: 0.77rem;
+    font-weight: 700;
+}
+
+.process-step strong {
+    display: block;
+    margin: 1px 0 3px;
+    color: #403354;
+    font-size: 0.81rem;
+}
+
+.process-step p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+
+.contact-link {
+    color: #5e2ac4;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.contact-link:hover {
+    text-decoration: underline;
+}
+
+.faq-section {
+    max-width: 920px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.faq-section h2 {
+    color: var(--ink);
+    font-family: Manrope, sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+}
+
+.accordion {
+    overflow: hidden;
+    border: 1px solid #e4ddee;
+    border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(71, 37, 130, 0.06);
+}
+
+.accordion-item {
+    border-color: var(--line);
+}
+
+.accordion-button {
+    color: #403354;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+    color: #5425ad;
+    background: #f4efff;
+    box-shadow: inset 0 -1px 0 rgba(111, 53, 220, 0.1);
+}
+
+.accordion-button:focus {
+    border-color: #aa89ec;
+    box-shadow: 0 0 0 0.2rem rgba(111, 53, 220, 0.16);
+}
+
+.accordion-body {
+    color: #647386;
+    font-size: 0.86rem;
+    line-height: 1.65;
+}
+
+.page-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    color: #77869a;
+    font-size: 0.76rem;
+}
+
+.toast {
+    border-color: #dfe6ee;
+    box-shadow: 0 12px 35px rgba(71, 37, 130, 0.18);
+}
+
+.toast-icon {
+    display: inline-grid;
+    width: 23px;
+    height: 23px;
+    place-items: center;
+    border-radius: 50%;
+    color: #fff;
+    background: #198754;
+}
+
+@media (max-width: 575.98px) {
+    .registration-card-header {
+        padding: 17px;
+    }
+
+    .section-card .card-body {
+        padding: 14px;
+    }
+
+    .page-footer {
+        flex-direction: column;
+    }
+}
